@@ -1,0 +1,4 @@
+git config --global user.name LuksBre
+git config --global user.email lucasbregadioli8@gmail.com
+
+dotnet new webapi -o GStore.API --use-controllers
