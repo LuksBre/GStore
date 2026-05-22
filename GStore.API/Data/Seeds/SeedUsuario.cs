@@ -2,7 +2,7 @@ using GStore.API.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
-namespace GStore.API.Data.Seeds
+namespace GStore.API.Data.Seeds;
 public class SeedUsuario
 {
     public SeedUsuario(ModelBuilder builder)
@@ -44,6 +44,13 @@ public class SeedUsuario
         #endregion
 
         #region Usuário Perfil
+        List<IdentityUserRole<string>> userRoles = [
+            new() {
+                UserId = usuarios[0].Id,
+                RoleId = perfis[0].Id
+            }
+        ];
+        builder.Entity<IdentityUserRole<string>>().HasData(userRoles);
         #endregion
     }
 }
