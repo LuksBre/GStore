@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace GStore.API.Models;
+namespace PFStore.API.Models;
 
 [Table("categorias")]
 public class Categoria

@@ -1,2 +1,2 @@
-# GStore
-Aplicação Web API para gerenciamento de produtos, com sistema de usuários JWT
+# PFStore
+Aplicação Web API para gerenciamento de produtos com sistemas de usuários JWT
